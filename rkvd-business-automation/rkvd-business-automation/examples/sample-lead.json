@@ -1,0 +1,11 @@
+{
+  "lead_id": "demo-1042",
+  "created_at": "2026-12-01T10:30:00Z",
+  "source": "demo-landing-page",
+  "name": "Asha Example",
+  "business_email": "asha@example.test",
+  "interest": "workflow consultation",
+  "consent_status": "explicit_opt_in",
+  "owner_id": "sales-demo-01",
+  "lifecycle_stage": "new"
+}
